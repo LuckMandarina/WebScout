@@ -1,26 +1,175 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
+
+
 :root {
-	--Rojo: #ec1414;
-    --Negro-campamento: #202124;
-    --Blanco-calido: #FAFAF7;
-    --Verde-boscoso:#315C43;
-    --Verde-musgo: #71845A;
-    --Azul-cielo: #315B83;
-    /* Secciones */
-    --Rojo-comu: #C62828;
-    --Azul-wak:#48A9D6;
-    --Verde-tropa: #46e47d;
-    --Amarillo-manada: #E9B949;
+    /* BRAND */
+    --color-primary: #EC1414;
+    --color-primary-hover: #c68128;
+    --color-secondary: #0c5e2e;
+    --color-accent: #105a9e;
+
+    /* BACKGROUNDS */
+    --color-background: #fafac9;
+    --color-surface: #ffffff;
+    --color-surface-alt: #bffa98;
+
+    /* TEXT */
+    --color-text-primary: #202124;
+    --color-text-secondary: #62666A;
+    --color-text-inverse: #fffade;
+
+    /* BORDERS */
+    --color-border: #E5E5E0;
+
+    /* SCOUT SECTIONS */
+    --section-comunidad: #ff1313;
+    --section-wak: #48A9D6;
+    --section-tropa: #1bcf5a;
+    --section-manada: #E9B949;
 }
 
+/*no se donde va el scroll behavior lpm. */
+
 html {
-	font-size: 62.5%;
-	font-family: 'Poppins', sans-serif;
+
+    /*Ajuste de tamaño html*/
+    font-size: 62.5%;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth !important;
 }
 
 * {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+
+    /*reset de la pagin*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+/* ********************************** */
+/*             HEADER                 */
+/* ********************************** */
+
+body {
+    background-color: var(--color-background);
+}
+
+.header {
+    background-color: var(--color-secondary);
+    height: 5rem;
+}
+
+.header .Secciones {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    height: 100%;
+
+}
+
+.header .Secciones a {
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    padding: 2rem;
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.header .Secciones .manada a:hover {
+    color: var(--section-manada);
+}
+
+.header .Secciones .tropa a:hover {
+    color: var(--section-tropa);
+}
+
+.header .Secciones .wak a:hover {
+    color: var(--section-wak);
+}
+
+.header .Secciones .comunidad a:hover {
+    color: var(--section-comunidad);
+}
+
+.header .Secciones .contacto a:hover {
+    color: var(--color-accent);
+}
+
+.header .Secciones .contacto {
+    margin-left: auto;
+    padding-right: 4rem;
+}
+
+.contacto span {
+    display: flex;
+    padding-left: 0.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ********************************** */
+/*          Banner bonito             */
+/* ********************************** */
+
+.BannerInicio {
+    padding-bottom: 10rem;
+}
+
+.banner {
+    padding-bottom: 10rem;
+    background-image: url('imgs/portada1.jpeg');
+    height: 60rem;
+    background-size: cover;
+    background-position: center;
+}
+
+.content-banner {
+    max-width: 90rem;
+    margin: 0 auto;
+    padding: 17rem 0;
+}
+
+.content-banner h1 {
+    color: var(--color-text-inverse);
+    font-size: 4.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.content-banner p {
+    color: var(--color-text-inverse);
+    font-size: 3.5rem;
+    font-weight: 500;
+}
+
+.content-banner a {
+    font-size: 1rem;
+    font-weight: 800;
+    margin-top: 2rem;
+    text-decoration: none;
+    color: var(--color-text-primary);
+    background-color: var(--color-surface);
+    display: inline-block;
+    padding: 1rem 4rem;
+    text-transform: uppercase;
+    border-radius: 3rem;
+    transition: all 0.3s ease;
+}
+
+.content-banner a:hover {
+    transition: all 0.3s ease;
+    background-color: var(--color-surface-alt);
+}
+
+/* Forzar desplazamiento suave en dispositivos con preferencia desactivada (pura estetica pa) */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: smooth;
+    }
 }
