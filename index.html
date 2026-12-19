@@ -6,13 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta content="web para el grupo scout 23 de costa rica">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=mail" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <link rel="icon" href="/imgs/Favicon.png" sizes="any">
     <title>Grupo 23 GyS</title>
 </head>
 
 <body>
 
-    <div class="header">
-        <header class="Guia">
+    <header class="Guia">
+        <div class="header">
 
             <div class="Secciones">
                 <span class="manada">
@@ -27,37 +39,45 @@
                 <span class="comunidad">
                     <a href="#">Comunidad</a>
                 </span>
-            </div>
 
-            <div class="contacto">
-                <span>
-                    <a href="#">Contactanos</a>
-                </span>
+                <div class="contacto">
+                    <a href="#">Contactanos
+                        <span class="material-symbols-outlined">
+                            mail
+                        </span>
+                    </a>
+                </div>
             </div>
-
-        </header>
-    </div>
+        </div>
+    </header>
 
     <div id="Main">
         <main class="Main">
 
-            <!--PORTADA DE INICIO, lo que la gente
-            va a ver cuando entre a la pagina basicamente-->
-            <div class="portada">
-                <h1 class="portada-text">Grupo Scout 23</h1>
-                <span class="Portada-acompañante">Siempre listos!⚜️</span>
-            </div>
+            <section class="BannerInicio">
+
+                <!--PORTADA DE INICIO, lo que la gente
+                va a ver cuando entre a la pagina basicamente-->
+                <div class="banner">
+                    <div class="content-banner">
+                        <h1>Grupo Scout 23</h1>
+                        <p class="content-banner-subtitle">Siempre listos!⚜️</p>
+                        <a href="#About-us">Explorar ahora</a>
+                    </div>
+                </div>
+            </section>
 
             <!--SOBRE USTEDES, aquí va un texto corto
             sobre su grupo, como se creo y algo que ustedes quieran
             comentar-->
-            <div class="About-us">
-                <h2 class="about-us-text">Sobre nosotros</h2>
-                <span class="about-us-text-linea"></span>
 
-                <p class="Texto"></p>
-            </div>
-
+            <section id="About-us">
+                <div class="About-us">
+                    <h1 class="about-us-text">Sobre nosotros</h1>
+                    <span class="about-us-text-linea"></span>
+                    <p class="Texto-grupo"></p>
+                </div>
+            </section>
             <!--Galeria de imagenes, aquí pueden reemplazar las imagenes
             por las suyas-->
             <div class="cuadro-de-IMGs">
@@ -69,7 +89,7 @@
 
     <div class="Secciones-Scout">
         <section class="manada">
-           <h1>Manada</h1> 
+            <h1>Manada</h1>
         </section>
 
         <section class="Tropa">
@@ -94,7 +114,7 @@
                         <li>Dirección: CTP San Rafael de Alajuela</li>
                         <li>Hora de reunion: 2:00pm - 4:00pm</li>
                         <li>Teléfono: +506 8392-9255</li>
-                        <li>Email:</li>
+                        <li>Email: grupo23@scout.com</li>
                     </ul>
                     <div class="social-pages">
                         <span class="facebook"><i class="fab fa-facebook-f"></i></span>
@@ -116,7 +136,6 @@
 
             <div class="copyright">
                 <p>Grupo 23 San Rafael Alajuela &copy;2027-2026</p>
-                <img src="img/payment.png" alt="pag">
             </div>
         </div>
     </footer>
